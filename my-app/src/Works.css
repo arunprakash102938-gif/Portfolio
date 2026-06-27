@@ -1,0 +1,37 @@
+body{
+            background-color: black;
+            padding-left: 100px;
+            padding-right: 50px;
+        }
+        .works{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 14px;
+        }
+        .box{
+            background:#29292c;
+            width: 300px;
+            padding:30px;
+            margin: 20px;
+            text-align:center;
+            color:white;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius:15px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .box:hover{
+            transform: translateY(-10px);
+            border: 1px solid #ff6b2b;
+        }
+        .box p{
+            color: #97938f;
+        }
+        h1{
+            color: white;
+            padding-left: 40px;
+            padding-top: 0px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 40px;
+        }

@@ -1,0 +1,59 @@
+.contact{
+    width: 70%;
+    margin-left: 180px;
+    text-align:center;
+    padding-top: 10px;
+}
+
+.contact h1{
+    color:white;
+    font-size:50px;
+}
+
+.contact line{
+    width:60px;
+    height:3px;
+    background:orangered;
+    margin:20px auto 40px;
+}
+.contact input,
+textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:30px;
+    background:transparent;
+    color:white;
+    border:1px solid gray;
+    border-radius: 5px;
+    font-size:15px;
+    box-sizing:border-box;
+}
+
+.contact textarea{
+    height:180px;
+}
+
+.contact button{
+    padding:15px 35px;
+    background:orangered;
+    color:white;
+    border:none;
+    cursor:pointer;
+    margin-left: 50px;
+}
+.icons{
+    display: flex;
+    justify-content: center;
+    margin-right: 40px;
+    margin-bottom: 40px;
+    padding-right: 20px;
+    margin-top: 50px;
+}
+.icons svg{
+    color: #ff6b2b;
+    font-size: 35px;
+}
+.icons a{
+    margin-left: 30px;
+    margin-right: 20px;
+}
